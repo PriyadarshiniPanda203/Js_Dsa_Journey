@@ -1,5 +1,5 @@
 function frequency_of_characters(arr){
-let obj={10:1};
+let obj={};
 for(let i=0 ; i<arr.length ; i++){
     if(obj[arr[i]]){    //{1,}
         obj[arr[i]] ++;
