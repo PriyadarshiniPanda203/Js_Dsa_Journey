@@ -1,3 +1,5 @@
+
+//print duplicate Elements 
 function duplicateElements(arr) {
     let obj = {};
     for (let i=0; i< arr.length; i++) {
