@@ -1,5 +1,4 @@
-//wajsp count how many zeros are present in the given number
-
+// Program for count how many zeros are present in the given number
 function zeroPresent(n){
 let count=0;
 while(n>0){
