@@ -1,0 +1,22 @@
+//find first n 3 digit palindrom numbers.
+
+function firstPalindrom(n){
+    let rev=0;
+    let dummy=n;
+    while(n>0){
+        rev=rev*10+n%10;
+        n=Math.floor(n/10)
+    }
+     return rev===dummy;
+}
+let values=[]
+let i=100;
+let num=5;
+while(values.length<num){
+    if(firstPalindrom(i)){
+        values.push(i);
+    }
+    i++;
+}
+console.log(values);
+firstPalindrom();
